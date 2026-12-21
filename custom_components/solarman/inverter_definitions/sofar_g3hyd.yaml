@@ -1274,21 +1274,25 @@ parameters:
       - name: Timed Charge Start
         platform: time
         rule: 9
+        dec: 0x100
         registers: [0x1113]
 
       - name: Timed Charge End
         platform: time
         rule: 9
+        dec: 0x100
         registers: [0x1114]
 
       - name: Timed Discharge Start
         platform: time
         rule: 9
+        dec: 0x100
         registers: [0x1115]
 
       - name: Timed Discharge End
         platform: time
         rule: 9
+        dec: 0x100
         registers: [0x1116]
 
       - name: "Timed Charge Power"
